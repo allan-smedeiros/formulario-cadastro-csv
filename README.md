@@ -26,4 +26,4 @@ O sistema permite a gestão centralizada de operações logísticas através de:
 1. **Pré-requisitos:** Certifique-se de ter o Python instalado em sua máquina.
 2. **Clone o repositório:**
    ```bash
-   git clone [https://github.com/seu-usuario/nome-do-repositorio.git](https://github.com/seu-usuario/nome-do-repositorio.git)
+   git clone [https://github.com/allan-smedeiros/formulario-cadastro-csv.git](https://github.com/allan-smedeiros/formulario-cadastro-csv.git)
